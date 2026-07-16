@@ -1,5 +1,4 @@
 #pragma once
-
 constexpr const char *BACKEND_URL = "https://ogfn-backend-gsr9.onrender.com";
 static const char* EPIC_DOMAINS[] = {
     "game-social.epicgames.com",
